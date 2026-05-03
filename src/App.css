@@ -1,0 +1,7 @@
+import WelcomeCard from './welcome-card'
+
+function App() {
+  return <WelcomeCard />
+}
+
+export default App
